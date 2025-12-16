@@ -1,6 +1,8 @@
 @extends('layouts.main')
 
+@section('title', 'Dashboard')
+
 @section('content')
-<h1 class="text-2xl font-bold">Dashboard</h1>
-<p>Login sebagai: {{ auth()->user()->role }}</p>
+<h3>Dashboard</h3>
+<p>Selamat datang di Sistem Manajemen Produk.</p>
 @endsection
